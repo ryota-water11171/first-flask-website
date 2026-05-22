@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Ryota Yamazaki  Website</title>
+
+<style>
+body {background-color: #111;
+color: white;
+font-family: Arial;
+text-align: center;
+padding-top: 50px;}
+
+h1 {color: white;
+font-size: 50px;}
+
+button {background-color: cyan;
+color: black;
+border: none
+padding: 15px 30px;
+font-size: 20px;
+border-radious: 10px;
+cursor: pointer;}
+
+button:hover {background-color: white;}
+</style>
+
+</head>
+
+<body>
+   <h1>Ryota Yamazaki</h1>
+
+<p>{{msg}}</p>
+
+
+
+<p>Pianist</p>
+
+<h2>Biography</h2>
+
+<p>Ryota Yamazaki is a pianist from Tokyo, and he started playing piano at the age of seven.In 2023, he received Third Prize and the junior jury prize at the 64th Ferruccio Busoni International Piano Competition. In 2025, he participated in the 19th International Chopin Competition and the 17th Van Cliburn International Piano Competition. </p>
+</body>
+
+<img src="{{ url_for('static',filename='IMG_7170.JPG')}}"width="700">
+
+
+
+<h2>Pages</h2>
+
+
+<a href="{{ url_for('videos')}}">
+    <button>Videos</button>
+</a>
+
+<br><br>
+
+
+<a href="{{ url_for('contact')}}">
+    <button>Contact</button>
+</a>
+
+
+ 
+
+</body>
+</html>
+

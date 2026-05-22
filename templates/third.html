@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact</title>
+
+<style>
+body {background-color: #111;
+color: white;
+font-family: Arial;
+text-align: center;
+padding-top: 50px;}
+
+input, textarea {width: 300px;
+padding: 10px;
+margin: 10px;}
+
+button {background-color: cyan;
+color: black;
+font-family: Arial
+border: none;
+padding: 15px 30px;
+font-size: 18px;
+}
+</style>
+</head>
+
+<body>
+<h1>Contact</h1>
+
+
+<p>Please send me a message</P>
+
+<form>
+  <input type="text" placeholder="Your Name"><br>
+  <input type="email" placeholder="Your Email"><br>
+  <textarea placeholder="Message"></textarea><br>
+</form>
+<br>
+
+<button>Send</button>
+
+<br>
+<br>
+
+<a href="{{ url_for('home') }}">
+    <button>Home</button></a>
+</body>
+</html>
